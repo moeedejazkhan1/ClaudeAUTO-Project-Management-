@@ -1,9 +1,5 @@
 # ClaudeAutoPM
 
-[![NPM Version](https://img.shields.io/npm/v/claude-autopm)](https://www.npmjs.com/package/claude-autopm)
-[![NPM Downloads](https://img.shields.io/npm/dm/claude-autopm)](https://www.npmjs.com/package/claude-autopm)
-[![MIT License](https://img.shields.io/badge/License-MIT-28a745)](LICENSE)
-[![GitHub Stars](https://img.shields.io/github/stars/rafeekpro/ClaudeAutoPM?style=social)](https://github.com/rafeekpro/ClaudeAutoPM)
 
 **AI-Powered Project Management Framework for Claude Code**
 
@@ -164,15 +160,6 @@ All commands run inside Claude Code (not terminal):
 - **Hybrid** — Maximum parallelization
 
 ---
-
-## Documentation
-
-- [Installation](https://rafeekpro.github.io/ClaudeAutoPM/getting-started/installation)
-- [Command Overview](https://rafeekpro.github.io/ClaudeAutoPM/user-guide/commands-overview)
-- [Agent Registry](https://rafeekpro.github.io/ClaudeAutoPM/user-guide/agents-overview)
-- [Plugin Development](https://rafeekpro.github.io/ClaudeAutoPM/developer-guide/plugin-development)
-- [Architecture](https://rafeekpro.github.io/ClaudeAutoPM/developer-guide/architecture)
-
 ---
 
 ## Why ClaudeAutoPM?
@@ -188,23 +175,4 @@ All commands run inside Claude Code (not terminal):
 
 ---
 
-## Contributing
-
-We welcome contributions! See [Contributing Guide](https://rafeekpro.github.io/ClaudeAutoPM/developer-guide/contributing).
-
-TDD is mandatory — every PR must follow Red-Green-Refactor.
-
----
-
-## License
-
-MIT License - see [LICENSE](LICENSE) for details.
-
----
-
-## Links
-
-- **Documentation**: [rafeekpro.github.io/ClaudeAutoPM](https://rafeekpro.github.io/ClaudeAutoPM/)
 - **npm**: [npmjs.com/package/claude-autopm](https://www.npmjs.com/package/claude-autopm)
-- **Issues**: [GitHub Issues](https://github.com/rafeekpro/ClaudeAutoPM/issues)
-- **Changelog**: [CHANGELOG.md](CHANGELOG.md)
