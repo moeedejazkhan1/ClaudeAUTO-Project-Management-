@@ -1,4 +1,4 @@
-# ClaudeAutoPM
+# ClaudeAuto Project Manager
 
 
 **AI-Powered Project Management Framework for Claude Code**
